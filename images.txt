@@ -1,0 +1,88 @@
+================================================================
+  ENOVEXA SOLUTIONS — IMAGE ASSETS LIST
+  Download each image and save in an "images/" folder
+  next to your index.html file.
+================================================================
+
+LOGO
+----
+File: images/logo.png
+Source: Use your uploaded Enovexa logo (the red circle logo).
+        Save it as: images/logo.png
+
+HERO SECTION
+------------
+File: images/hero-bg.jpg  (NOT required — using Unsplash URL)
+URL:  https://images.unsplash.com/photo-1551434678-e076c223a692?w=1400&q=90
+Desc: Digital marketing team at work — used as hero background
+
+ABOUT SECTION
+-------------
+URL:  https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=90
+Desc: Team collaboration photo — used in About section
+
+PORTFOLIO / DIGITAL SHOWCASE SECTION
+-------------------------------------
+1. https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=90
+   Desc: Analytics / E-Commerce Platform
+
+2. https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=90
+   Desc: Digital Marketing / AI Campaigns
+
+3. https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=90
+   Desc: Analytics Dashboard SaaS
+
+4. https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=90
+   Desc: Mobile App Development (FinTech)
+
+5. https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=800&q=90
+   Desc: Business Consulting / Team Strategy
+
+6. https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=800&q=90
+   Desc: SEO / Digital Marketing Campaign
+
+PORTFOLIO GRID SECTION
+-----------------------
+7. https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=90
+   Desc: Enterprise E-Commerce Platform (wide)
+
+8. https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=90
+   Desc: FinTech iOS & Android App
+
+9. https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=90
+   Desc: Analytics Dashboard SaaS
+
+10. https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=800&q=90
+    Desc: AI-Powered SEO Campaign
+
+11. https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=90
+    Desc: Global Tech Summit / Event Management
+
+TESTIMONIAL AVATARS
+--------------------
+12. https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80
+    Desc: John Mitchell — CEO, TechVenture USA
+
+13. https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=100&q=80
+    Desc: Priya Sharma — Founder, HealthApp India
+
+14. https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80
+    Desc: Ahmed Al-Khouri — Director, GrowthCo UAE
+
+================================================================
+  HOW TO USE LOCAL IMAGES (optional, for offline use):
+  1. Download each image from the URLs above
+  2. Save them in a folder called "images/" beside index.html
+  3. Replace the Unsplash URL in index.html with: images/filename.jpg
+  
+  FOLDER STRUCTURE:
+  enovexa/
+  ├── index.html
+  ├── style.css
+  ├── script.js
+  └── images/
+      ├── logo.png        ← your uploaded logo
+      ├── hero-bg.jpg
+      ├── about-team.jpg
+      └── ... (other images)
+================================================================

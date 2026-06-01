@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enovexa Solutions — Innovation, Elevated</title>
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- Razorpay -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- In your <ul class="nav-links"> add: -->
+  <li><a href="#mission">Mission</a></li>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="logo" style="padding:2px 0"><img src="logo.png" alt="loading"
+        style="height:52px;width:auto;object-fit:contain;display:block" /></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Clients</a></li>
+      <li><a href="#payment">Pay Invoice</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-portal" onclick="openPortal()">🔐 Employee Portal</button>
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Free
+        Consulting →</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1400&q=90"
+        alt="Digital marketing team at work" />
+    </div>
+
+
+
+    <div class="hero-content">
+      <div class="hero-label">🌐 Global Tech &amp; Marketing · Est. 2018</div>
+      <h1>GROWTH FOCUSED<br>DIGITAL STRATEGY</h1>
+      <p class="hero-desc">We are Enovexa Solutions — a premium software, AI, and digital marketing company powering
+        businesses across India, USA, Australia, and the UAE with world-class digital products.</p>
+      <div class="hero-why">
+        <div class="why-chip"><span class="wi">🏆</span> ISO Certified</div>
+        <div class="why-chip"><span class="wi">⚡</span> 72-hr Turnaround</div>
+        <div class="why-chip"><span class="wi">🤖</span> AI-Powered</div>
+        <div class="why-chip"><span class="wi">🌍</span> 4 Global Offices</div>
+        <div class="why-chip"><span class="wi">🔒</span> Enterprise Security</div>
+        <div class="why-chip"><span class="wi">🕐</span> 24/7 Support</div>
+      </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Free Consulting →</a>
+        <a href="#portfolio" class="btn-outline">View Our Work</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">150<span>+</span></div>
+        <div class="stat-label">Clients Served</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">200<span>+</span></div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">4</div>
+        <div class="stat-label">Global Offices</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">5<span>★</span></div>
+        <div class="stat-label">Client Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span class="ticker-item">Web Development<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Mobile Apps<span class="ticker-sep"></span></span>
+      <span class="ticker-item">AI Marketing<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Digital Marketing<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Custom Software<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Event Management<span class="ticker-sep"></span></span>
+      <span class="ticker-item">UI/UX Design<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Cloud Solutions<span class="ticker-sep"></span></span>
+      <span class="ticker-item">SEO &amp; Growth<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Razorpay Payments<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Web Development<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Mobile Apps<span class="ticker-sep"></span></span>
+      <span class="ticker-item">AI Marketing<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Digital Marketing<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Custom Software<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Event Management<span class="ticker-sep"></span></span>
+      <span class="ticker-item">UI/UX Design<span class="ticker-sep"></span></span>
+      <span class="ticker-item">Cloud Solutions<span class="ticker-sep"></span></span>
+      <span class="ticker-item">SEO &amp; Growth<span class="ticker-sep"></span></span>
+    </div>
+  </div>
+
+  <!-- SERVICE STRIP -->
+  <div class="service-strip">
+    <div class="sstrip-item">
+      <div class="sstrip-icon">📊</div>
+      <h4>Marketing Planning</h4>
+      <p>Strategic roadmaps designed for measurable growth and efficiency.</p>
+    </div>
+    <div class="sstrip-item">
+      <div class="sstrip-icon">🌐</div>
+      <h4>Internet Marketing</h4>
+      <p>Full-funnel digital campaigns that convert clicks into customers.</p>
+    </div>
+    <div class="sstrip-item">
+      <div class="sstrip-icon">⚙️</div>
+      <h4>Business Consulting</h4>
+      <p>Expert advisory that aligns technology with your business goals.</p>
+    </div>
+    <div class="sstrip-item">
+      <div class="sstrip-icon">🔬</div>
+      <h4>Marketing Research</h4>
+      <p>Data-driven insights to power smarter, faster decisions.</p>
+    </div>
+  </div>
+
+  <!-- DIGITAL SHOWCASE -->
+  <section class="digital-section" id="digital">
+    <div style="text-align:center">
+      <span class="sec-label fade-up" style="justify-content:center">Digital Excellence</span>
+      <h2 class="sec-title fade-up" style="text-align:center">Elevating Business Through<br><em>Strategy &amp;
+          Execution</em></h2>
+      <p class="sec-sub fade-up" style="margin:14px auto 0;text-align:center">Combining creative brilliance with
+        cutting-edge technology to build digital solutions that drive real results.</p>
+    </div>
+    <div class="digital-grid" style="margin-top:48px">
+      <div class="digital-card fade-up">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=90" alt="Web Solutions" />
+        <div class="digital-card-overlay">
+          <div class="digital-card-tag">Web Solutions</div>
+          <h4>Enterprise-Grade Web Platforms</h4>
+        </div>
+      </div>
+      <div class="digital-card fade-up" style="transition-delay:.1s">
+        <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=90" alt="Digital Marketing" />
+        <div class="digital-card-overlay">
+          <div class="digital-card-tag">Digital Marketing</div>
+          <h4>AI-Powered Campaign Management</h4>
+        </div>
+      </div>
+      <div class="digital-card fade-up" style="transition-delay:.2s">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=90" alt="Analytics" />
+        <div class="digital-card-overlay">
+          <div class="digital-card-tag">Analytics &amp; Growth</div>
+          <h4>Data Intelligence Dashboards</h4>
+        </div>
+      </div>
+      <div class="digital-card fade-up" style="transition-delay:.05s">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=90" alt="Mobile App" />
+        <div class="digital-card-overlay">
+          <div class="digital-card-tag">Mobile Apps</div>
+          <h4>Cross-Platform iOS &amp; Android</h4>
+        </div>
+      </div>
+      <div class="digital-card fade-up" style="transition-delay:.15s">
+        <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=800&q=90" alt="Team" />
+        <div class="digital-card-overlay">
+          <div class="digital-card-tag">Business Consulting</div>
+          <h4>Strategic Business Transformation</h4>
+        </div>
+      </div>
+      <div class="digital-card fade-up" style="transition-delay:.25s">
+        <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=800&q=90" alt="SEO" />
+        <div class="digital-card-overlay">
+          <div class="digital-card-tag">SEO &amp; Growth</div>
+          <h4>Search Dominance Campaigns</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:#fff">
+    <div class="about-wrap">
+      <div class="about-img-wrap fade-up">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=90" alt="Enovexa Team"
+          loading="lazy">
+        <div class="about-img-badge">
+          <div class="big">30+</div>
+          <small>Years Combined<br>Experience</small>
+        </div>
+        <div class="about-floating">
+          <div class="about-floating-icon">🏆</div>
+          <div class="about-floating-text">
+            <strong>Award-Winning Agency</strong>
+            <span>Top-rated in India, USA &amp; UAE</span>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="transition-delay:.15s">
+        <span class="sec-label">About Us</span>
+        <h2 class="sec-title">Innovative Digital Solutions for<br><em>Your Business Growth</em></h2>
+        <p class="sec-sub">Enovexa is a dynamic technology company dedicated to transforming the digital landscape with
+          innovative solutions tailored to meet the evolving needs of businesses. As the Best Software Development and
+          Digital Marketing Company, we specialize in event management systems, ticketing platforms, custom software
+          development, digital marketing, and AI-driven strategies.</p>
+        <p class="sec-sub" style="margin-top:12px">Our expert team combines creativity with technical prowess to deliver
+          seamless, scalable products that solve real-world challenges in today's digital-first world. Committed to
+          excellence, we leverage cutting-edge technologies and industry insights to ensure every Enovexa solution is
+          crafted with precision, security, and forward-thinking design.</p>
+        <p class="sec-sub" style="margin-top:12px">What sets us apart is our dedication to building lasting
+          relationships. We're not just service providers — we're partners in your growth journey. With 24/7
+          availability and personalized support, we make sure your business goals are always within reach.</p>
+        <ul class="about-list">
+          <li>Custom software engineered for scale and speed</li>
+          <li>AI-powered marketing that drives measurable ROI</li>
+          <li>Dedicated teams across India, USA, Australia &amp; UAE</li>
+          <li>End-to-end solutions from concept to deployment</li>
+          <li>Transparent process with 24/7 client support</li>
+          <li>Agile methodology with weekly delivery milestones</li>
+        </ul>
+        <div style="margin-top:36px;display:flex;gap:14px;flex-wrap:wrap">
+          <a href="#contact" class="btn-primary">Start a Project →</a>
+          <a href="#mission" class="btn-outline" style="color:var(--green);border-color:var(--border)">Our Mission →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <div class="values-section" id="values">
+    <div style="text-align:center">
+      <span class="sec-label fade-up" style="justify-content:center">Our DNA</span>
+      <h2 class="sec-title fade-up">The Values Behind<br>Every <em style="color:var(--accent)">Solution</em></h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card fade-up">
+        <div class="value-icon">💡</div>
+        <h3>Innovation First</h3>
+        <p>We don't just follow tech trends — we stay 3 steps ahead. Every project is approached with a mindset of
+          solving tomorrow's problems today, using AI, automation, and emerging technologies.</p>
+        <div class="value-card-line"></div>
+      </div>
+      <div class="value-card fade-up" style="transition-delay:.1s">
+        <div class="value-icon">🤝</div>
+        <h3>Client Integrity</h3>
+        <p>Transparency is not optional. We share honest timelines, real costs, and clear communication. Our clients
+          always know where their project stands — no surprises, no hidden fees.</p>
+        <div class="value-card-line"></div>
+      </div>
+      <div class="value-card fade-up" style="transition-delay:.2s">
+        <div class="value-icon">🎯</div>
+        <h3>Measurable Impact</h3>
+        <p>Beautiful code and design are worthless without results. Every deliverable we ship is tied to KPIs — user
+          growth, conversion rates, performance metrics, or revenue increase.</p>
+        <div class="value-card-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MISSION & VISION -->
+  <section class="mission-vision-section" id="mission">
+    <div style="text-align:center;margin-bottom:52px">
+      <span class="sec-label fade-up" style="justify-content:center">Our Purpose</span>
+      <h2 class="sec-title fade-up">Mission &amp; <em>Vision</em></h2>
+      <p class="sec-sub fade-up" style="margin:14px auto 0;text-align:center">The principles that guide everything we
+        build and every partnership we forge.</p>
+    </div>
+    <div class="mv-grid">
+      <div class="mv-card fade-up">
+        <div class="mv-icon-wrap">🎯</div>
+        <div class="mv-tag">Our Mission</div>
+        <h3>Elevating Innovation<br>Across Every Sector</h3>
+        <p>Enovexa Solutions is on a mission to elevate innovation across various sectors by harnessing cutting-edge
+          technology and creative problem-solving. Our goal is to empower businesses to transcend conventional
+          boundaries and embrace a future where innovative solutions drive growth and efficiency. By integrating
+          advanced analytics, artificial intelligence, and sustainable practices, we aim to transform challenges into
+          opportunities that benefit not just our clients, but society as a whole.</p>
+        <p style="margin-top:12px">At Enovexa, we believe that true innovation is not only about developing new products
+          but also about fostering a culture that encourages continuous improvement and adaptability. Together, we
+          strive to create a dynamic ecosystem where ideas flourish, and visionary concepts become reality, ultimately
+          reshaping the way industries operate and thrive in an ever-evolving landscape.</p>
+        <ul class="mv-list">
+          <li>AI-powered business transformation</li>
+          <li>Culture of continuous improvement &amp; adaptability</li>
+          <li>Sustainable, society-benefiting solutions</li>
+          <li>Innovation ecosystem where ideas flourish</li>
+        </ul>
+      </div>
+      <div class="mv-card fade-up" style="transition-delay:.15s">
+        <div class="mv-icon-wrap">🔭</div>
+        <div class="mv-tag">Our Vision</div>
+        <h3>Sustainable Innovation<br>for Future Generations</h3>
+        <p>At Enovexa Solutions, our vision is to pave the way for innovative and sustainable business practices that
+          empower our clients to achieve their goals. We aim to be a leader in delivering cutting-edge technological
+          solutions that not only optimize efficiency but also promote environmental responsibility. By harnessing the
+          power of data analytics, artificial intelligence, and cloud computing, we seek to transform the way businesses
+          operate, enabling them to adapt in an ever-changing market landscape.</p>
+        <p style="margin-top:12px">Our commitment to continuous improvement and customer satisfaction drives us to
+          foster long-term partnerships, built on trust and collaboration. Together with our clients, we aspire to
+          create a future where technology and sustainability go hand in hand, enhancing productivity while safeguarding
+          our planet for future generations.</p>
+        <ul class="mv-list">
+          <li>Data analytics &amp; cloud computing leadership</li>
+          <li>Long-term partnerships built on trust</li>
+          <li>Technology &amp; sustainability in harmony</li>
+          <li>Environmental responsibility in every solution</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- SERVICES -->
+  <section class="services-bg" id="services">
+    <div style="text-align:center">
+      <span class="sec-label fade-up" style="justify-content:center">What We Do</span>
+      <h2 class="sec-title fade-up">Our Core <em>Services</em></h2>
+      <p class="sec-sub fade-up" style="margin:14px auto 0;text-align:center">End-to-end digital solutions that power
+        your business growth worldwide.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-icon">🌐</div>
+        <h3>Web Solutions</h3>
+        <p>Custom websites and web apps built with cutting-edge tech for performance, SEO, and conversion. From landing
+          pages to full-stack platforms.</p><a class="learn" href="#">Learn more →</a>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.1s">
+        <div class="service-icon">📱</div>
+        <h3>Mobile App Development</h3>
+        <p>Native and cross-platform iOS &amp; Android apps with stunning UX, seamless APIs, and enterprise-grade
+          architecture.</p><a class="learn" href="#">Learn more →</a>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.2s">
+        <div class="service-icon">📈</div>
+        <h3>Digital Marketing</h3>
+        <p>Data-driven campaigns — SEO, PPC, social media, and content marketing — that turn clicks into loyal
+          customers.</p><a class="learn" href="#">Learn more →</a>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.05s">
+        <div class="service-icon">⚙️</div>
+        <h3>Custom Software</h3>
+        <p>Bespoke software development tailored to your unique workflows. CRMs, ERPs, automation tools, and SaaS
+          platforms.</p><a class="learn" href="#">Learn more →</a>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.15s">
+        <div class="service-icon">🤖</div>
+        <h3>AI-Driven Marketing</h3>
+        <p>Harness artificial intelligence for hyper-personalised campaigns, predictive analytics, and automated
+          customer journeys.</p><a class="learn" href="#">Learn more →</a>
+      </div>
+      <div class="service-card fade-up" style="transition-delay:.25s">
+        <div class="service-icon">🎯</div>
+        <h3>Event Management</h3>
+        <p>Full-service corporate and digital event management — from strategy to execution — that leaves lasting
+          impressions.</p><a class="learn" href="#">Learn more →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <div class="stats-band">
+    <div class="stats-band-item">
+      <div class="stats-band-num">1.75<span>M</span></div>
+      <div class="stats-band-lbl">Worldwide Clients</div>
+    </div>
+    <div class="stats-band-item">
+      <div class="stats-band-num">340<span>%</span></div>
+      <div class="stats-band-lbl">Avg. Revenue Increase</div>
+    </div>
+    <div class="stats-band-item">
+      <div class="stats-band-num">6<span>×</span></div>
+      <div class="stats-band-lbl">Avg. Marketing ROI</div>
+    </div>
+    <div class="stats-band-item">
+      <div class="stats-band-num">200<span>+</span></div>
+      <div class="stats-band-lbl">Projects Delivered</div>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" style="background:#fff">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px">
+      <div>
+        <span class="sec-label fade-up">Our Work</span>
+        <h2 class="sec-title fade-up">Recent <em>Projects</em></h2>
+      </div>
+      <a href="#" class="btn-outline"
+        style="font-size:.83rem;padding:10px 22px;color:var(--green);border-color:var(--border);border-radius:8px;text-decoration:none;font-family:var(--body);font-weight:700;transition:all .2s"
+        onmouseover="this.style.background='var(--green)';this.style.color='#fff'"
+        onmouseout="this.style.background='transparent';this.style.color='var(--green)'">View All →</a>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item fade-up"><img
+          src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=90" alt="E-Commerce Platform"
+          loading="lazy">
+        <div class="portfolio-overlay"><span>E-Commerce / Web</span>
+          <h4>Enterprise E-Commerce Platform</h4>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" style="transition-delay:.1s"><img
+          src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=90" alt="Mobile App" loading="lazy">
+        <div class="portfolio-overlay"><span>Mobile App</span>
+          <h4>FinTech iOS &amp; Android App</h4>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" style="transition-delay:.05s"><img
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=90" alt="Dashboard" loading="lazy">
+        <div class="portfolio-overlay"><span>SaaS / Software</span>
+          <h4>Analytics Dashboard SaaS</h4>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" style="transition-delay:.15s"><img
+          src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=800&q=90" alt="Marketing" loading="lazy">
+        <div class="portfolio-overlay"><span>Digital Marketing</span>
+          <h4>AI-Powered SEO Campaign</h4>
+        </div>
+      </div>
+      <div class="portfolio-item fade-up" style="transition-delay:.2s"><img
+          src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=90" alt="Event" loading="lazy">
+        <div class="portfolio-overlay"><span>Event Management</span>
+          <h4>Global Tech Summit 2024</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section style="background:var(--light-gray);padding:72px 5vw">
+    <span class="sec-label fade-up">Our Stack</span>
+    <h2 class="sec-title fade-up">Built With <em>Industry-Leading</em> Technology</h2>
+    <div class="tech-logos fade-up">
+      <span class="tech-badge">React</span><span class="tech-badge">Next.js</span>
+      <span class="tech-badge">Laravel</span><span class="tech-badge">Node.js</span>
+      <span class="tech-badge">Flutter</span><span class="tech-badge">Swift</span>
+      <span class="tech-badge">Python</span><span class="tech-badge">TensorFlow</span>
+      <span class="tech-badge">AWS</span><span class="tech-badge">Docker</span>
+      <span class="tech-badge">MySQL</span><span class="tech-badge">MongoDB</span>
+      <span class="tech-badge">Tailwind CSS</span><span class="tech-badge">GraphQL</span>
+      <span class="tech-badge">Firebase</span><span class="tech-badge">Razorpay</span>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-bg" id="testimonials">
+    <div style="text-align:center">
+      <span class="sec-label fade-up" style="justify-content:center">Testimonials</span>
+      <h2 class="sec-title fade-up">Clients <em>Love</em> Our Work</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card fade-up">
+        <div class="stars">★★★★★</div>
+        <p>"Enovexa transformed our digital presence completely. Their team is professional, creative, and delivers on
+          time. Our online sales increased by 340% within 6 months."</p>
+        <div class="testi-author"><img class="testi-avatar"
+            src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="John M">
+          <div class="testi-info"><strong>John Mitchell</strong><span>CEO, TechVenture USA</span></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.1s">
+        <div class="stars">★★★★★</div>
+        <p>"Outstanding mobile app development. The Flutter app they built for us runs flawlessly on both iOS and
+          Android. Our user retention jumped to 78% after launch."</p>
+        <div class="testi-author"><img class="testi-avatar"
+            src="https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=100&q=80" alt="Priya S">
+          <div class="testi-info"><strong>Priya Sharma</strong><span>Founder, HealthApp India</span></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:.2s">
+        <div class="stars">★★★★★</div>
+        <p>"The AI marketing campaigns delivered by Enovexa exceeded all expectations. ROI was 6x our investment in just
+          the first quarter. Absolutely world-class team."</p>
+        <div class="testi-author"><img class="testi-avatar"
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Ahmed K">
+          <div class="testi-info"><strong>Ahmed Al-Khouri</strong><span>Director, GrowthCo UAE</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICES -->
+  <section id="offices" style="background:#fff">
+    <div class="global-section">
+      <span class="sec-label fade-up" style="justify-content:center">Worldwide Presence</span>
+      <h2 class="sec-title fade-up">Our Global <em>Offices</em></h2>
+      <p class="sec-sub fade-up" style="margin:14px auto 0;text-align:center">Serving clients across four continents
+        with local expertise and global standards.</p>
+    </div>
+    <div class="offices-grid">
+      <div class="office-card fade-up">
+        <div class="office-flag">🇮🇳</div>
+        <h4>India</h4>
+        <p>Headquarters &amp; Engineering Hub<br><small style="color:var(--muted)">+91 84689 00600</small></p>
+      </div>
+      <div class="office-card fade-up" style="transition-delay:.1s">
+        <div class="office-flag">🇺🇸</div>
+        <h4>USA</h4>
+        <p>North America Operations<br><small style="color:var(--muted)">+1 904 235 9447</small></p>
+      </div>
+      <div class="office-card fade-up" style="transition-delay:.2s">
+        <div class="office-flag">🇦🇺</div>
+        <h4>Australia</h4>
+        <p>Asia-Pacific Regional Office<br><small style="color:var(--muted)">+61 430 770 205</small></p>
+      </div>
+      <div class="office-card fade-up" style="transition-delay:.3s">
+        <div class="office-flag">🇦🇪</div>
+        <h4>UAE</h4>
+        <p>Middle East &amp; Gulf Region<br><small style="color:var(--muted)">+971 50 417 0991</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT PORTAL -->
+  <div class="payment-section" id="payment">
+    <div class="payment-wrap">
+      <div style="text-align:center">
+        <span class="sec-label fade-up" style="justify-content:center">Secure Payments</span>
+        <h2 class="sec-title fade-up">Pay Your <em>Invoice</em></h2>
+        <p class="sec-sub fade-up" style="margin:14px auto 0;max-width:400px;text-align:center">Securely pay your
+          Enovexa invoice online using UPI, cards, net banking, or wallets via Razorpay.</p>
+      </div>
+      <div class="payment-card fade-up">
+        <h3>💳 Invoice Payment</h3>
+        <p>Enter your invoice details below to proceed with secure payment.</p>
+        <div class="pay-field">
+          <label>Invoice Number</label>
+          <input type="text" id="inv-id" placeholder="e.g. ENV-2025-001" />
+        </div>
+        <div class="pay-field">
+          <label>Your Name</label>
+          <input type="text" id="pay-name" placeholder="Full name on invoice" />
+        </div>
+        <div class="pay-field">
+          <label>Email Address</label>
+          <input type="email" id="pay-email" placeholder="your@email.com" />
+        </div>
+        <div class="pay-field">
+          <label>Amount (₹)</label>
+          <input type="number" id="pay-amount" placeholder="Enter amount from invoice" min="1" />
+        </div>
+        <div class="pay-methods">
+          <div class="pm">💳 Cards</div>
+          <div class="pm">📱 UPI</div>
+          <div class="pm">🏦 Net Banking</div>
+          <div class="pm">👛 Wallets</div>
+        </div>
+        <button class="razorpay-btn" onclick="initiatePayment()">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+          Pay Securely via Razorpay
+        </button>
+        <div class="secure-note">🔒 256-bit SSL encrypted · PCI-DSS compliant · Powered by Razorpay</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA BAND -->
+  <div class="cta-band" id="contact">
+    <h2>Let's Discuss &amp; Start <em style="font-style:normal;border-bottom:3px solid var(--accent)">Your Project</em>
+    </h2>
+    <p>Our team will get back to you within 24 hours with a tailored proposal.</p>
+    <button class="btn-white"
+      onclick="alert('📧 Email us: info@enovexa.com\n📞 India: +91 84689 00600\n🌐 USA: +1 904 235 9447')">Start Your
+      Project →</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" style="display:inline-block"><img src="logo.png" alt="Enovexa Solutions"
+            style="height:46px;width:auto;object-fit:contain;display:block" /></a>
+        <p>Innovation, Elevated. Building world-class digital solutions for businesses across India, USA, Australia, and
+          UAE since 2018.</p>
+        <div style="margin-top:16px;display:flex;gap:8px">
+          <a class="social-btn" href="#" title="LinkedIn">in</a>
+          <a class="social-btn" href="#" title="Twitter">𝕏</a>
+          <a class="social-btn" href="#" title="Instagram">IG</a>
+          <a class="social-btn" href="#" title="Facebook">f</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#">Web Solutions</a></li>
+          <li><a href="#">Mobile Apps</a></li>
+          <li><a href="#">Digital Marketing</a></li>
+          <li><a href="#">Custom Software</a></li>
+          <li><a href="#">AI Marketing</a></li>
+          <li><a href="#">Event Management</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#" onclick="openPortal();return false">Employee Portal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-engage">
+        <h5>Engage</h5>
+        <div class="engage-item"><strong>USA</strong> +1 904 235 9447</div>
+        <div class="engage-item"><strong>AUS</strong> +61 430 770 205</div>
+        <div class="engage-item"><strong>IND</strong> +91 84689 00600</div>
+        <div class="engage-item"><strong>UAE</strong> +971 50 417 0991</div>
+        <a class="engage-email" href="mailto:info@enovexa.com">info@enovexa.com</a>
+      </div>
+      <div class="footer-transform">
+        <h5>Transform</h5>
+        <div class="sub-form">
+          <input type="text" id="sub-name" placeholder="Your full name" />
+          <input type="email" id="sub-email" placeholder="Your email address *" required />
+          <input type="text" id="sub-company" placeholder="Company name (optional)" />
+          <select id="sub-service">
+            <option value="">Service of interest...</option>
+            <option>Web Solutions</option>
+            <option>Mobile App Development</option>
+            <option>Digital Marketing</option>
+            <option>Custom Software</option>
+            <option>AI-Driven Marketing</option>
+            <option>Event Management</option>
+          </select>
+          <div class="check-row">
+            <input type="checkbox" id="sub-news" checked />
+            <label for="sub-news">Subscribe to newsletter &amp; updates</label>
+          </div>
+          <button class="sub-btn" onclick="handleSubscribe()">Submit your information now</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Enovexa Solutions Pvt. Ltd. All rights reserved.</p>
+      <p style="font-size:.73rem;color:rgba(255,255,255,.2)">Powered by AI · Secured by Razorpay</p>
+    </div>
+  </footer>
+
+  <!-- AI CHAT WIDGET -->
+  <button id="chat-btn" onclick="toggleChat()" title="Chat with Enovexa AI">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M12 2C6.48 2 2 6.02 2 11c0 2.87 1.33 5.43 3.42 7.14L4 22l4.23-1.41C9.4 20.85 10.67 21 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z" />
+    </svg>
+  </button>
+  <div id="chat-window">
+    <div class="chat-head">
+      <div class="chat-avatar">🤖</div>
+      <div class="chat-head-info">
+        <h4>Enovexa AI Assistant</h4>
+        <span>Online · Powered by Claude AI</span>
+      </div>
+      <button class="chat-close" onclick="toggleChat()">✕</button>
+    </div>
+    <div class="chat-msgs" id="chat-msgs">
+      <div class="msg bot">👋 Hi! I'm the Enovexa AI assistant. How can I help you today? You can ask me about our
+        services, pricing, portfolio, or how to get started!</div>
+    </div>
+    <div class="chat-quick">
+      <button class="qchip" onclick="sendQuick('What services does Enovexa offer?')">Our Services</button>
+      <button class="qchip" onclick="sendQuick('How do I get a quote?')">Get a Quote</button>
+      <button class="qchip" onclick="sendQuick('Tell me about your portfolio')">Portfolio</button>
+      <button class="qchip" onclick="sendQuick('What are your contact details?')">Contact Info</button>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chat-in" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendMsg()" />
+      <button class="chat-send" onclick="sendMsg()">
+        <svg viewBox="0 0 24 24">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- EMPLOYEE PORTAL MODAL -->
+  <div class="modal-overlay" id="portal-modal">
+    <div class="modal-box">
+      <div id="portal-login-screen">
+        <div class="modal-head">
+          <h3>🔐 Employee Portal</h3>
+          <button class="modal-close" onclick="closePortal()">✕</button>
+        </div>
+        <div class="modal-body">
+          <div style="text-align:center;margin-bottom:26px">
+            <div style="font-size:2.8rem;margin-bottom:10px">👤</div>
+            <p style="color:var(--muted);font-size:.86rem">Enovexa staff access only. Enter your credentials below.</p>
+          </div>
+          <div class="portal-login">
+            <div>
+              <label>Employee ID</label>
+              <input type="text" id="emp-id" placeholder="e.g. ENV-0042" />
+            </div>
+            <div>
+              <label>Password</label>
+              <input type="password" id="emp-pass" placeholder="••••••••" />
+            </div>
+            <button class="portal-btn" onclick="portalLogin()">Sign In to Portal →</button>
+            <p class="portal-hint">Demo credentials: ID = <strong>ENV-001</strong> · Password = <strong>enovexa</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="portal-dash" id="portal-dash-screen">
+        <div class="dash-head">
+          <h3>👋 Welcome, Riya Menon</h3>
+          <button onclick="portalLogout()"
+            style="color:rgba(255,255,255,.6);background:none;border:none;cursor:pointer;font-size:.8rem;font-family:var(--body)">Sign
+            Out</button>
+        </div>
+        <div class="dash-tabs">
+          <button class="dash-tab active" onclick="switchTab(event,'dash-home')">Dashboard</button>
+          <button class="dash-tab" onclick="switchTab(event,'dash-payslip')">Payslip</button>
+          <button class="dash-tab" onclick="switchTab(event,'dash-leave')">Leave</button>
+          <button class="dash-tab" onclick="switchTab(event,'dash-tasks')">Tasks</button>
+        </div>
+        <div class="dash-content">
+          <div class="dash-panel active" id="dash-home">
+            <div class="dash-stat-row">
+              <div class="dash-stat">
+                <div class="val">12</div>
+                <div class="lbl">Leave Balance (days)</div>
+              </div>
+              <div class="dash-stat">
+                <div class="val">3</div>
+                <div class="lbl">Pending Tasks</div>
+              </div>
+              <div class="dash-stat">
+                <div class="val">5</div>
+                <div class="lbl">Days to Payday</div>
+              </div>
+              <div class="dash-stat">
+                <div class="val">★ 4.8</div>
+                <div class="lbl">Your Rating</div>
+              </div>
+            </div>
+            <p
+              style="font-size:.75rem;color:var(--muted);margin-bottom:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase">
+              Announcements</p>
+            <ul class="dash-list">
+              <li>Team outing scheduled for June 15 <span class="badge green">New</span></li>
+              <li>Q2 appraisal forms due June 30 <span class="badge yellow">Pending</span></li>
+              <li>Work from home policy updated <span class="badge green">Info</span></li>
+            </ul>
+          </div>
+          <div class="dash-panel" id="dash-payslip">
+            <p
+              style="font-size:.75rem;color:var(--muted);margin-bottom:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase">
+              Recent Payslips</p>
+            <ul class="dash-list">
+              <li>May 2025 – ₹45,000 net <span class="badge green">Download</span></li>
+              <li>April 2025 – ₹45,000 net <span class="badge green">Download</span></li>
+              <li>March 2025 – ₹44,500 net <span class="badge green">Download</span></li>
+            </ul>
+            <p style="margin-top:16px;font-size:.78rem;color:var(--muted)">📧 Payslips are also emailed to your
+              registered company email on the 1st of each month.</p>
+          </div>
+          <div class="dash-panel" id="dash-leave">
+            <div class="dash-stat-row">
+              <div class="dash-stat">
+                <div class="val">12</div>
+                <div class="lbl">Casual Leave Left</div>
+              </div>
+              <div class="dash-stat">
+                <div class="val">5</div>
+                <div class="lbl">Sick Leave Left</div>
+              </div>
+            </div>
+            <p
+              style="font-size:.75rem;color:var(--muted);margin-bottom:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase">
+              Recent Requests</p>
+            <ul class="dash-list">
+              <li>May 10–11 (Casual) <span class="badge green">Approved</span></li>
+              <li>April 3 (Sick) <span class="badge green">Approved</span></li>
+              <li>June 20–22 (Casual) <span class="badge yellow">Pending</span></li>
+            </ul>
+            <button class="portal-btn" style="margin-top:14px;padding:10px"
+              onclick="alert('Leave application form would open here.')">+ Apply for Leave</button>
+          </div>
+          <div class="dash-panel" id="dash-tasks">
+            <p
+              style="font-size:.75rem;color:var(--muted);margin-bottom:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase">
+              My Tasks</p>
+            <ul class="dash-list">
+              <li>Update client onboarding docs <span class="badge yellow">In Progress</span></li>
+              <li>Submit Q2 performance report <span class="badge red">Overdue</span></li>
+              <li>Review design mockups for ENV-0087 <span class="badge green">Done</span></li>
+              <li>Team standup slides for Friday <span class="badge yellow">Pending</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
